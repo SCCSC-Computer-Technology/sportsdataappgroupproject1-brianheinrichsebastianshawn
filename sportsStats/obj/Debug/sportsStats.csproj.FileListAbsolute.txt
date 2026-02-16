@@ -10,3 +10,15 @@ C:\Users\Shawn\Documents\sportsStats\obj\Debug\sportsStats.csproj.GenerateResour
 C:\Users\Shawn\Documents\sportsStats\obj\Debug\sportsStats.csproj.CoreCompileInputs.cache
 C:\Users\Shawn\Documents\sportsStats\obj\Debug\sportsStats.exe
 C:\Users\Shawn\Documents\sportsStats\obj\Debug\sportsStats.pdb
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\bin\Debug\sportsStats.exe.config
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\bin\Debug\sportsStats.exe
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\bin\Debug\sportsStats.pdb
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.csproj.AssemblyReference.cache
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.Form1.resources
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.PlayersHockeyControl.resources
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.Properties.Resources.resources
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.TeamsHockeyControl.resources
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.csproj.GenerateResource.cache
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.csproj.CoreCompileInputs.cache
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.exe
+C:\Users\Shawn\Documents\sportsdataappgroupproject1-brianheinrichsebastianshawn\sportsStats\obj\Debug\sportsStats.pdb
