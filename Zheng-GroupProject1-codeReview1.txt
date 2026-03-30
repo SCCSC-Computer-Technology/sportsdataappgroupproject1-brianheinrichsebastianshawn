@@ -1,0 +1,5 @@
+Hello Group,
+
+I just saw your project, and I was not able to use the application. I don't know if I had clone it wrong, but the app doesn't show data. Also, looking through your app, I don't see anywhere that would pull the data in or where the data is coming from. 
+
+Despite that, I can see that yall had a Hockey and Soccer tab. And underneath, there are buttons that shows team, players, stats and schedule. But when I press on the button, nothing changes besides the label on the top. And I notice that the label doesn't change for stats and schedule. Furthermore, the label doesn't change if you click on anything once you hit Soccer button. There some latency issues; sometime you would hit a button and nothing changes, but if you hit it again, the label changed. Overall, it seems very incomplete. 
